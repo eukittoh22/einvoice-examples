@@ -80,10 +80,10 @@ German suppliers ahead of the **January 2027** XRechnung mandate.
 
 ## Checking a file
 
-You can validate any of these against your own EN 16931 / Schematron toolchain.
-If you just want to see the rule reported in the browser without uploading
-anything to a server, the validator at **baseinvoice.eu** runs entirely
-client-side (the XML never leaves your machine):
+Each broken file violates its named rule under the EN 16931 standard — validate
+them against your own Schematron / EN 16931 toolchain to confirm against your
+stack. For a quick in-browser check that never uploads your XML anywhere, the
+validator at **baseinvoice.eu** runs entirely client-side:
 
 https://www.baseinvoice.eu/en/validate
 
